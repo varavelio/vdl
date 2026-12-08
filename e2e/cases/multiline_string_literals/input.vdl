@@ -160,16 +160,16 @@ const escapedNested = {
   ]
 }
 
-const policyStyle = "
-  principal.id == resource.ownerId &&
-  principal.department == 'Finance'
+const indentedExpr = "
+  alpha == beta &&
+  gamma == 'delta'
 "
 
 @meta({
-  allow "principal.role == 'Admin' &&
-    context.mfaVerified == true"
+  allow "alpha == 'Admin' &&
+    beta == true"
   note "escaped \"note\" with \\ backslash"
 })
-type PolicyAnnotated {
+type MetaAnnotated {
   value string
 }

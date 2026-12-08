@@ -2113,15 +2113,15 @@ func TestParserMultilineStringsVerbatim(t *testing.T) {
 	})
 
 	t.Run("Multiline annotation argument", func(t *testing.T) {
-		input := "@policy({\n  allow \"\n    principal.id == resource.ownerId\n  \"\n})\ntype CanRead {\n  principal User\n}\n"
+		input := "@meta({\n  allow \"\n    alpha == beta\n  \"\n})\ntype CanRead {\n  owner User\n}\n"
 		parsed, err := ParserInstance.ParseString("schema.vdl", input)
 		require.NoError(t, err)
 		ann := parsed.Declarations[0].Type.Annotations[0]
-		require.Equal(t, "policy", ann.Name)
+		require.Equal(t, "meta", ann.Name)
 		require.NotNil(t, ann.Argument.Object)
 		require.Equal(
 			t,
-			"\n    principal.id == resource.ownerId\n  ",
+			"\n    alpha == beta\n  ",
 			ann.Argument.Object.Entries[0].Value.Scalar.Str.String(),
 		)
 	})

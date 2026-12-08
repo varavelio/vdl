@@ -55,7 +55,7 @@ Plugins are free to specialize, but they should not redefine shared meaning.
 
 If a VPP says that an annotation has a specific behavior, a compliant plugin must follow that behavior. It may generate language-specific APIs, add useful helper files, or integrate with a framework, but it must not silently change the meaning of the protocol.
 
-This is especially important when plugins are chained together. A foundational plugin may generate basic models, while another plugin may generate services, events, policies, adapters, or documentation that references those models. The only way that composition stays reliable is if each plugin can depend on stable protocol semantics.
+This is especially important when plugins are chained together. A foundational plugin may generate basic models, while another plugin may generate services, events, adapters, or documentation that references those models. The only way that composition stays reliable is if each plugin can depend on stable protocol semantics.
 
 In other words, a VPP is the agreement that lets independently developed plugins behave like part of one coherent system.
 

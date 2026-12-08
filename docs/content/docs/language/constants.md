@@ -68,14 +68,12 @@ const prompt = "line one
 line two"
 ```
 
-When the consumer ignores whitespace, indent freely for readability. Policy
-expressions are one example: the policy parser ignores insignificant
-whitespace, so this is fine:
+When the consumer ignores whitespace, indent freely for readability:
 
 ```vdl
 const expr = "
-  principal.id == resource.ownerId &&
-  principal.department == 'Finance'
+  alpha == beta &&
+  gamma == 'delta'
 "
 ```
 

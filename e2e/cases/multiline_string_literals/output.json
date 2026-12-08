@@ -291,6 +291,14 @@
     },
     {
       "annotations": [],
+      "name": "indentedExpr",
+      "value": {
+        "kind": "string",
+        "stringValue": "\n  alpha == beta \u0026\u0026\n  gamma == 'delta'\n"
+      }
+    },
+    {
+      "annotations": [],
       "name": "nestedMultiline",
       "value": {
         "kind": "object",
@@ -342,14 +350,6 @@
       "value": {
         "kind": "string",
         "stringValue": "first line\nsecond line\nthird line"
-      }
-    },
-    {
-      "annotations": [],
-      "name": "policyStyle",
-      "value": {
-        "kind": "string",
-        "stringValue": "\n  principal.id == resource.ownerId \u0026\u0026\n  principal.department == 'Finance'\n"
       }
     },
     {
@@ -455,7 +455,7 @@
                 "key": "allow",
                 "value": {
                   "kind": "string",
-                  "stringValue": "principal.role == 'Admin' \u0026\u0026\n    context.mfaVerified == true"
+                  "stringValue": "alpha == 'Admin' \u0026\u0026\n    beta == true"
                 }
               },
               {
@@ -470,7 +470,7 @@
           "name": "meta"
         }
       ],
-      "name": "PolicyAnnotated",
+      "name": "MetaAnnotated",
       "typeRef": {
         "kind": "object",
         "objectFields": [

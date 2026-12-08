@@ -111,28 +111,6 @@
     - validation
     - forms
 
-- name: vdl-plugin-policy-go
-  official: true
-  category: Policy
-  icon: shield
-  description: Go policy builders and a typed policy catalog from @policy annotated types.
-  link: https://github.com/varavelio/vdl-plugin-policy-go
-  tags:
-    - golang
-    - go
-    - policy
-
-- name: vdl-plugin-policy-ts
-  official: true
-  category: Policy
-  icon: shield
-  description: TypeScript policy builders and a typed policy catalog from @policy annotated types.
-  link: https://github.com/varavelio/vdl-plugin-policy-ts
-  tags:
-    - typescript
-    - ts
-    - policy
-
 - name: vdl-plugin-meta
   official: true
   category: Metadata

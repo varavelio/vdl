@@ -276,15 +276,15 @@ break does.
 
 ```vdl
 const expr = "
-  principal.id == resource.ownerId &&
-  principal.department == 'Finance'
+  alpha == beta &&
+  gamma == 'delta'
 "
 
 const quote = "say \"hi\""
 ```
 
 When a value is whitespace-sensitive, place content at column zero. When the
-consumer ignores whitespace (for example a policy expression parser), indent
+consumer ignores whitespace, indent
 freely for readability.
 
 ### Object Literals

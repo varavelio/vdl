@@ -9,7 +9,7 @@ weight: 2
 
 A Core plugin is responsible for turning plain VDL declarations into idiomatic source code. It should generate the basic model layer that the rest of the ecosystem can trust: types, enums, and constants.
 
-Core plugins are intentionally narrow. They do not implement other plugn behavior like RPC, event routing, authorization policy, etc. Their job is to produce a stable, high-quality foundation that other plugins can build on.
+Core plugins are intentionally narrow. They do not implement other plugn behavior like RPC, event routing, authorization logic, etc. Their job is to produce a stable, high-quality foundation that other plugins can build on.
 
 ## Scope
 
@@ -21,7 +21,7 @@ A VPP-0 Core plugin handles exactly these VDL declaration families.
 
 Everything outside those primitives belongs to another protocol or to an extension plugin.
 
-For example, a Core plugin may generate a Go struct, a TypeScript interface, a Rust struct, an enum type, or exported constants. It should not generate HTTP handlers, event publishers, policy evaluators, or application-specific code.
+For example, a Core plugin may generate a Go struct, a TypeScript interface, a Rust struct, an enum type, or exported constants. It should not generate HTTP handlers, event publishers, authorization evaluators, or application-specific code.
 
 ## Purpose
 
